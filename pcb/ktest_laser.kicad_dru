@@ -1,0 +1,7 @@
+(version 1)
+
+# Laser-etch home fabrication rules for AtomStack P1
+# Minimum reliable feature size: 0.5mm clearance, 0.8mm traces
+(rule "laser_min_clearance"
+   (constraint clearance (min 0.5mm))
+)
