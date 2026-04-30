@@ -3101,16 +3101,16 @@
 		(uuid "42718c70-e737-4ee7-a130-f156bd9935f4")
 	)
 	(junction
+		(at 200.66 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d0811b6-be88-4c80-aa70-4e92bc498d9c")
+	)
+	(junction
 		(at 45.72 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "617575bc-4c8b-4b32-b5b2-c95d6e0d2519")
-	)
-	(junction
-		(at 200.66 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c304d8f-3dd0-46bc-98fc-94f6d578c5ab")
 	)
 	(junction
 		(at 204.47 30.48)
@@ -3544,7 +3544,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 49.53) (xy 200.66 44.45)
+			(xy 200.66 49.53) (xy 200.66 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4054,7 +4054,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 36.83) (xy 200.66 30.48)
+			(xy 200.66 35.56) (xy 200.66 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4593,7 +4593,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 200.66 40.64 0)
+		(at 200.66 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4604,7 +4604,7 @@
 		(fields_autoplaced yes)
 		(uuid "149afe85-1488-4361-9a50-ee4586efb5a2")
 		(property "Reference" "R2"
-			(at 203.2 39.3699 0)
+			(at 203.2 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4615,7 +4615,7 @@
 			)
 		)
 		(property "Value" "R_US"
-			(at 203.2 41.9099 0)
+			(at 203.2 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4625,8 +4625,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 201.676 40.894 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 201.676 39.624 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4637,7 +4637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 40.64 0)
+			(at 200.66 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4648,7 +4648,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 200.66 40.64 0)
+			(at 200.66 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +6005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 209.296 39.624 90)
 			(hide yes)
 			(show_name no)
