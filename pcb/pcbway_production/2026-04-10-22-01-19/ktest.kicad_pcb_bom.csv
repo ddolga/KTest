@@ -1,0 +1,6 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,KiLib_Generator
+J1,1,Conn_01x09_Pin,PinHeader_1x09_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x09, script generated",connector/pin_header_socket
+J2,1,Conn_01x20_Pin,PinHeader_1x20_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x20, script generated",
+"R1, R2",2,R_US,R_0201_0603Metric,,,,smt,"Resistor, US symbol",
+U2,1,ProMicro,ProMicro-NoSilk,,,,tht,,
+U3,1,MCP23017x-x-SS,SSOP-28_5.3x10.2mm_P0.65mm,,,,smt,"16-bit I/O expander, I2C, interrupts, w pull-ups, SSOP-28",
