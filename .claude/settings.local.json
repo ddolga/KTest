@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/ddolg/CLionProjects/KTest -path *pico* -name Wire.h)"
+    ]
+  }
+}

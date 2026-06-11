@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c \"dir /b \"\"C:\\\\Program Files\\\\KiCad\\\\10.0\\\\\"\"\")",
+      "PowerShell($kicad = \"C:\\\\Program Files\\\\KiCad\\\\10.0\\\\bin\\\\kicad-cli.exe\"; & $kicad --version)"
+    ]
+  }
+}
